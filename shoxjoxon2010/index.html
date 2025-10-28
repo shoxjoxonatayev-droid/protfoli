@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shohjahon Atayev | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="bg"></canvas>
+
+  <header class="nav">
+    <h1 class="brand">Shohjahon<span>Atoboyev</span></h1>
+    <nav>
+      <a href="#about">Men haqimda</a>
+      <a href="#skills">Ko‘nikmalar</a>
+      <a href="#projects">Loyihalar</a>
+      <a href="#contact">Aloqa</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero reveal">
+      <div class="hero-left">
+        <h2 class="title">Salom, men <span class="typed-text"></span><span class="cursor">|</span></h2>
+        <p class="lead">Men 16 yoshdaman va 2 yildan beri dasturlash bilan shug‘ullanaman.  
+        Frontend va JavaScript yo‘nalishida o‘zimni rivojlantiryapman 🚀</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn primary">Loyihalarim</a>
+          <a href="#contact" class="btn outline">Bog‘lanish</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="avatar-wrap">
+          <div class="avatar-glow"></div>
+          <img src="dev.jpg" alt="Shohjahon" class="avatar">
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section reveal">
+      <h2>Men haqimda</h2>
+      <p>Men Shohjahon Atayevman — 16 yoshdaman va dasturlashga 2 yildan beri qiziqaman.
+        HTML, CSS, JavaScript texnologiyalarida ishlayman va zamonaviy web saytlarga jon kiritishni yoqtiraman.</p>
+      <ul class="about-list">
+        <li>Frontend Developer</li>
+        <li>Creative Designer</li>
+        <li>JavaScript Lover</li>
+        <li>Animator Coder</li>
+      </ul>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <h2>Ko‘nikmalar</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>HTML</h3>
+          <div class="bar"><div class="bar-fill" data-fill="95%"></div></div>
+        </div>
+        <div class="skill-card">
+          <h3>CSS</h3>
+          <div class="bar"><div class="bar-fill" data-fill="90%"></div></div>
+        </div>
+        <div class="skill-card">
+          <h3>JavaScript</h3>
+          <div class="bar"><div class="bar-fill" data-fill="85%"></div></div>
+        </div>
+        <div class="skill-card">
+          <h3>React</h3>
+          <div class="bar"><div class="bar-fill" data-fill="70%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <h2>Loyihalar</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <img src="proj1.jpg" alt="Portfolio">
+          <div class="project-body">
+            <h3>Portfolio Sayt</h3>
+            <p>Neon animatsiyali shaxsiy portfolio.</p>
+            <div class="p-footer">
+              <a href="#" class="link">Ko‘rish</a>
+              <div class="tags"><span>#frontend</span><span>#design</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="proj2.jpg" alt="ToDo App">
+          <div class="project-body">
+            <h3>ToDo App</h3>
+            <p>JavaScript asosida ishlovchi samarali web ilova.</p>
+            <div class="p-footer">
+              <a href="#" class="link">Ko‘rish</a>
+              <div class="tags"><span>#js</span><span>#app</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="proj3.jpg" alt="Weather App">
+          <div class="project-body">
+            <h3>Weather App</h3>
+            <p>API orqali ob-havo ma’lumotini olib keluvchi web dastur.</p>
+            <div class="p-footer">
+              <a href="#" class="link">Ko‘rish</a>
+              <div class="tags"><span>#api</span><span>#weather</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <h2>Aloqa</h2>
+      <form class="contact-form">
+        <div class="field full">
+          <input type="text" id="name" placeholder=" " required>
+          <span>Ismingiz</span>
+        </div>
+        <div class="field full">
+          <input type="email" id="email" placeholder=" " required>
+          <span>Email</span>
+        </div>
+        <div class="field full">
+          <textarea id="message" placeholder=" " rows="4" required></textarea>
+          <span>Xabar</span>
+        </div>
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Yuborish</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">© 2025 Shohjahon Atayev | Barcha huquqlar himoyalangan.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
